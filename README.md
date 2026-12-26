@@ -1,10 +1,10 @@
-# Lecture 11: Data tables and doc strings in Cucumber
+# Lecture 12: Background, Rule and how to write clean Gherkin
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=oe3-StjuQVA (public from 15 Jan 2027)
+Video: https://www.youtube.com/watch?v=vTlhY-KLo6Y (public from 17 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 11. To code along, start from the branch [`lecture-10`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-10).
+This branch has the project exactly as it is at the end of lecture 12. To code along, start from the branch [`lecture-11`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-11).
 
 ## Before you start
 

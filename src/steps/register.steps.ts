@@ -43,6 +43,10 @@ When('I fill in the registration form with these details:', async function (this
   await fillForm(this, table.rowsHash());
 });
 
+When('I fill in the registration form with the email {string}', async function (this: CustomWorld, email: string) {
+  await fillForm(this, { email });
+});
+
 When('I submit the registration form', async function (this: CustomWorld) {
   await this.page.getByRole('button', { name: 'Create Account' }).click();
 });
