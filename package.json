@@ -5,6 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "cucumber-js",
+    "test:smoke": "cucumber-js -p smoke",
+    "test:ci": "cucumber-js -p ci",
     "typecheck": "tsc"
   },
   "keywords": [],

@@ -1,10 +1,10 @@
-# Lecture 12: Background, Rule and how to write clean Gherkin
+# Lecture 13: Cucumber tags and profiles: smoke, regression and mobile runs
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=vTlhY-KLo6Y (public from 17 Jan 2027)
+Video: https://www.youtube.com/watch?v=t2A1NLanYWY (public from 18 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 12. To code along, start from the branch [`lecture-11`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-11).
+This branch has the project exactly as it is at the end of lecture 13. To code along, start from the branch [`lecture-12`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-12).
 
 ## Before you start
 
@@ -19,6 +19,8 @@ npm install
 npx playwright install chromium
 npm test
 ```
+
+Only the smoke tests: `npm run test:smoke`
 
 ## All lectures
 

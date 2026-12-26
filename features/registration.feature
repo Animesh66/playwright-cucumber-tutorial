@@ -1,3 +1,4 @@
+@registration @regression
 Feature: Registration
   As a new visitor
   I want to create an account
@@ -8,6 +9,7 @@ Feature: Registration
 
   Rule: A visitor can register with valid details
 
+    @smoke
     Scenario: Register a new customer
       When I fill in the registration form with my details
       And I submit the registration form

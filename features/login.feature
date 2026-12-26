@@ -1,3 +1,4 @@
+@login @regression
 Feature: Login
   As a registered customer
   I want to sign in to my account
@@ -6,6 +7,7 @@ Feature: Login
   Background:
     Given I am on the login page
 
+  @smoke
   Scenario: Successful login with valid details
     When I login with email "demo@example.com" and password "Demo@1234"
     Then I should see the greeting "Hi, Demo User"

@@ -16,3 +16,9 @@ Feature: Shop page
       | Furniture   | 5     |
       | Clothing    | 5     |
       | Food        | 5     |
+
+  @mobile
+  Scenario: The shop works on a phone
+    Given I am on the shop page
+    When I select the category "Furniture"
+    Then I should see 5 products
