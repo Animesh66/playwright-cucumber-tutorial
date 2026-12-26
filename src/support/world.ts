@@ -3,6 +3,8 @@ import type { BrowserContext, Page } from '@playwright/test';
 import { LoginPage } from '../pages/login-page';
 import { ShopPage } from '../pages/shop-page';
 import { RegisterPage } from '../pages/register-page';
+import { CartPage } from '../pages/cart-page';
+import { CheckoutPage } from '../pages/checkout-page';
 
 export class CustomWorld extends World {
   context!: BrowserContext;
@@ -19,6 +21,14 @@ export class CustomWorld extends World {
 
   get registerPage() {
     return new RegisterPage(this.page);
+  }
+
+  get cartPage() {
+    return new CartPage(this.page);
+  }
+
+  get checkoutPage() {
+    return new CheckoutPage(this.page);
   }
 }
 

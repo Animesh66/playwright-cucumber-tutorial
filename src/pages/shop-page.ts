@@ -18,4 +18,8 @@ export class ShopPage {
   async chooseCategory(category: string) {
     await this.page.getByRole('button', { name: category, exact: true }).click();
   }
+
+  async addToCart(product: string) {
+    await this.card(product).getByRole('button', { name: 'Add to Cart' }).click();
+  }
 }
