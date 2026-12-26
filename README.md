@@ -1,10 +1,10 @@
-# Lecture 17: API testing with Playwright and Cucumber BDD
+# Lecture 18: Hybrid tests: API login and test data for faster UI tests
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=vC0Bu7gHEuc (public from 25 Jan 2027)
+Video: https://www.youtube.com/watch?v=uscsKh1wdh4 (public from 27 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 17. To code along, start from the branch [`lecture-16`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-16).
+This branch has the project exactly as it is at the end of lecture 18. To code along, start from the branch [`lecture-17`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-17).
 
 ## Before you start
 

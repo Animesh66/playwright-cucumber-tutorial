@@ -5,6 +5,7 @@ import { ShopPage } from '../pages/shop-page';
 import { RegisterPage } from '../pages/register-page';
 import { CartPage } from '../pages/cart-page';
 import { CheckoutPage } from '../pages/checkout-page';
+import { ShopApi, type Session } from '../api/shop-api';
 
 export class CustomWorld extends World {
   context!: BrowserContext;
@@ -32,6 +33,19 @@ export class CustomWorld extends World {
 
   get checkoutPage() {
     return new CheckoutPage(this.page);
+  }
+
+  get shopApi() {
+    return new ShopApi(this.api);
+  }
+
+  async useSession(session: Session) {
+    await this.context.addInitScript((data) => {
+      if (sessionStorage.getItem('ready')) return;
+      sessionStorage.setItem('ready', 'yes');
+      localStorage.setItem('token', data.token);
+      localStorage.setItem('user', JSON.stringify(data.user));
+    }, session);
   }
 }
 
