@@ -1,10 +1,10 @@
-# Lecture 19: Cucumber reports, parallel execution and retries
+# Lecture 20: GitHub Actions CI pipeline and Cucumber interview questions
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=j648v1hiUq0 (public from 29 Jan 2027)
+Video: https://www.youtube.com/watch?v=n1jhc6YeIek (public from 31 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 19. To code along, start from the branch [`lecture-18`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-18).
+This branch has the project exactly as it is at the end of lecture 20. To code along, start from the branch [`lecture-19`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-19).
 
 ## Before you start
 

@@ -1,0 +1,53 @@
+name: Cucumber tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 2 * * *'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      mongo:
+        image: mongo:7
+        ports: ['27017:27017']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Animesh66/demo-front-end
+          path: shop
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Start the demo shop
+        working-directory: shop
+        run: |
+          npm ci
+          npm ci --prefix server
+          npm ci --prefix client
+          npm run dev &
+          npx wait-on -t 90000 http://localhost:3000/api/products http://localhost:5173
+
+      - name: Create the demo user
+        run: |
+          curl -f -X POST http://localhost:3000/api/auth/register \
+            -H 'Content-Type: application/json' \
+            -d '{"name":"Demo User","email":"demo@example.com","password":"Demo@1234","gender":"male"}'
+
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:ci
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: test-report
+          path: |
+            reports/
+            test-results/
