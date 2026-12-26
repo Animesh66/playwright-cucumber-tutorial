@@ -1,8 +1,10 @@
-import { BeforeAll, Before, After, AfterAll } from '@cucumber/cucumber';
+import { BeforeAll, Before, After, AfterAll, setDefaultTimeout } from '@cucumber/cucumber';
 import { chromium, type Browser } from '@playwright/test';
 import { CustomWorld } from './world';
 
 let browser: Browser;
+
+setDefaultTimeout(60_000);
 
 BeforeAll(async function () {
   browser = await chromium.launch({ headless: false, slowMo: 300 });
@@ -11,6 +13,7 @@ BeforeAll(async function () {
 Before(async function (this: CustomWorld) {
   this.context = await browser.newContext();
   this.page = await this.context.newPage();
+  this.page.setDefaultTimeout(10_000);
 });
 
 After(async function (this: CustomWorld, { pickle, result }) {
