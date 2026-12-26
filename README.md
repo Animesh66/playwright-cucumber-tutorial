@@ -1,10 +1,10 @@
-# Lecture 16: Debugging: screenshots, trace viewer and config
+# Lecture 17: API testing with Playwright and Cucumber BDD
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=KiKD_bEnU1g (public from 24 Jan 2027)
+Video: https://www.youtube.com/watch?v=vC0Bu7gHEuc (public from 25 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 16. To code along, start from the branch [`lecture-15`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-15).
+This branch has the project exactly as it is at the end of lecture 17. To code along, start from the branch [`lecture-16`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-16).
 
 ## Before you start
 

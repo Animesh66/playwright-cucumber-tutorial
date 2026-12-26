@@ -1,5 +1,5 @@
 import { World, setWorldConstructor } from '@cucumber/cucumber';
-import type { BrowserContext, Page } from '@playwright/test';
+import type { APIRequestContext, APIResponse, BrowserContext, Page } from '@playwright/test';
 import { LoginPage } from '../pages/login-page';
 import { ShopPage } from '../pages/shop-page';
 import { RegisterPage } from '../pages/register-page';
@@ -10,6 +10,9 @@ export class CustomWorld extends World {
   context!: BrowserContext;
   page!: Page;
   email = '';
+  api!: APIRequestContext;
+  response!: APIResponse;
+  token = '';
 
   get loginPage() {
     return new LoginPage(this.page);
