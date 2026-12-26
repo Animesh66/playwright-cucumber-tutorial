@@ -1,10 +1,10 @@
-# Lecture 10: Scenario Outline and Examples: data driven testing
+# Lecture 11: Data tables and doc strings in Cucumber
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=7IrZZixwPNY (public from 13 Jan 2027)
+Video: https://www.youtube.com/watch?v=oe3-StjuQVA (public from 15 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 10. To code along, start from the branch [`lecture-09`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-09).
+This branch has the project exactly as it is at the end of lecture 11. To code along, start from the branch [`lecture-10`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-10).
 
 ## Before you start
 

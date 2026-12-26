@@ -9,6 +9,15 @@ Feature: Registration
     And I submit the registration form
     Then I should see the message "Account created!"
 
+  Scenario: Register with my own details
+    Given I am on the registration page
+    When I fill in the registration form with these details:
+      | name     | Rahul Verma |
+      | gender   | Male        |
+      | birthday | 1990-02-14  |
+    And I submit the registration form
+    Then I should see the message "Account created!"
+
   Scenario Outline: Registration is refused when <reason>
     Given I am on the registration page
     When I fill in the registration form with password "<password>" and repeat "<repeat>"
