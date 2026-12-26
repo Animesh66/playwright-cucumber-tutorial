@@ -1,10 +1,10 @@
-# Lecture 13: Cucumber tags and profiles: smoke, regression and mobile runs
+# Lecture 14: Page Object Model with Playwright and Cucumber
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=t2A1NLanYWY (public from 18 Jan 2027)
+Video: https://www.youtube.com/watch?v=O5tGAylRCxM (public from 20 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 13. To code along, start from the branch [`lecture-12`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-12).
+This branch has the project exactly as it is at the end of lecture 14. To code along, start from the branch [`lecture-13`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-13).
 
 ## Before you start
 

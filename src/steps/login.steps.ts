@@ -3,14 +3,12 @@ import { expect } from '@playwright/test';
 import { CustomWorld } from '../support/world';
 
 Given('I am on the login page', async function (this: CustomWorld) {
-  await this.page.goto('http://localhost:5173/login');
+  await this.loginPage.open();
 });
 
 When('I login with email {string} and password {string}', async function (this: CustomWorld, email: string, password: string) {
   this.email = email;
-  await this.page.getByPlaceholder('you@example.com').fill(email);
-  await this.page.getByPlaceholder('Enter your password').fill(password);
-  await this.page.getByRole('button', { name: 'Sign In' }).click();
+  await this.loginPage.login(email, password);
 });
 
 Then('I should see the greeting {string}', async function (this: CustomWorld, greeting: string) {

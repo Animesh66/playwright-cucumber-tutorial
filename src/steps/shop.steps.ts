@@ -3,14 +3,13 @@ import { expect } from '@playwright/test';
 import { CustomWorld } from '../support/world';
 
 Given('I am on the shop page', async function (this: CustomWorld) {
-  await this.page.goto('http://localhost:5173/shop');
+  await this.shopPage.open();
 });
 
 When('I choose/select the category {string}', async function (this: CustomWorld, category: string) {
-  await this.page.getByRole('button', { name: category, exact: true }).click();
+  await this.shopPage.chooseCategory(category);
 });
 
 Then('I should see {int} product(s)', async function (this: CustomWorld, count: number) {
-  const buttons = this.page.getByRole('button', { name: 'Add to Cart' });
-  await expect(buttons).toHaveCount(count);
+  await expect(this.shopPage.addToCartButtons).toHaveCount(count);
 });
