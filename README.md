@@ -1,10 +1,10 @@
-# Lecture 4: Step definitions: connect Gherkin with Playwright
+# Lecture 5: Cucumber hooks: Before, After, BeforeAll and AfterAll
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=Up8FGKEVKLc (public from 3 Jan 2027)
+Video: https://www.youtube.com/watch?v=MLcg28idr6k (public from 4 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 4. To code along, start from the branch [`lecture-03`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-03).
+This branch has the project exactly as it is at the end of lecture 5. To code along, start from the branch [`lecture-04`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-04).
 
 ## Before you start
 

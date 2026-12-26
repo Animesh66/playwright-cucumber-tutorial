@@ -1,16 +1,8 @@
-import { Given, When, Then, After } from '@cucumber/cucumber';
-import { chromium, expect, type Browser, type Page } from '@playwright/test';
-
-let browser: Browser;
-let page: Page;
-
-After(async function () {
-  await browser?.close();
-});
+import { Given, When, Then } from '@cucumber/cucumber';
+import { expect } from '@playwright/test';
+import { page } from '../support/hooks';
 
 Given('I am on the login page', async function () {
-  browser = await chromium.launch({ headless: false, slowMo: 400 });
-  page = await browser.newPage();
   await page.goto('http://localhost:5173/login');
 });
 
