@@ -1,10 +1,10 @@
-# Lecture 3: Learn Gherkin and write your first Cucumber feature file
+# Lecture 4: Step definitions: connect Gherkin with Playwright
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=ohcNlgmgFSw (public from 1 Jan 2027)
+Video: https://www.youtube.com/watch?v=Up8FGKEVKLc (public from 3 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 3. To code along, start from the branch [`lecture-02`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-02).
+This branch has the project exactly as it is at the end of lecture 4. To code along, start from the branch [`lecture-03`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-03).
 
 ## Before you start
 
