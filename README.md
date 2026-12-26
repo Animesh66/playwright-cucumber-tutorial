@@ -1,10 +1,10 @@
-# Lecture 8: Assertions, auto waiting and timeouts without sleep
+# Lecture 9: Cucumber expressions and custom parameter types
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=XH2b7S4wYu4 (public from 10 Jan 2027)
+Video: https://www.youtube.com/watch?v=el6ZbpHBV-I (public from 11 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 8. To code along, start from the branch [`lecture-07`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-07).
+This branch has the project exactly as it is at the end of lecture 9. To code along, start from the branch [`lecture-08`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-08).
 
 ## Before you start
 
