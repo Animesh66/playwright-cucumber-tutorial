@@ -1,10 +1,10 @@
-# Lecture 6: Custom World: share page and data between steps
+# Lecture 7: Playwright locators and actions in Cucumber steps
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=HTOhrpjYLKA (public from 6 Jan 2027)
+Video: https://www.youtube.com/watch?v=wYwmqVUQ-yI (public from 8 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 6. To code along, start from the branch [`lecture-05`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-05).
+This branch has the project exactly as it is at the end of lecture 7. To code along, start from the branch [`lecture-06`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-06).
 
 ## Before you start
 
