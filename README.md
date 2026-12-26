@@ -1,10 +1,10 @@
-# Lecture 9: Cucumber expressions and custom parameter types
+# Lecture 10: Scenario Outline and Examples: data driven testing
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=el6ZbpHBV-I (public from 11 Jan 2027)
+Video: https://www.youtube.com/watch?v=7IrZZixwPNY (public from 13 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 9. To code along, start from the branch [`lecture-08`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-08).
+This branch has the project exactly as it is at the end of lecture 10. To code along, start from the branch [`lecture-09`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-09).
 
 ## Before you start
 

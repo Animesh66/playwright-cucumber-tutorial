@@ -3,8 +3,16 @@ Feature: Shop page
   I want to filter the products
   So that I can find something faster
 
-  Scenario: Filter products by category
+  Scenario Outline: Filter products by <category>
     Given I am on the shop page
-    Then I should see 40 products
-    When I select the category "Home Decor"
-    Then I should see 8 products
+    When I select the category "<category>"
+    Then I should see <count> products
+
+    Examples:
+      | category    | count |
+      | Electronics | 11    |
+      | Home Decor  | 8     |
+      | Accessories | 6     |
+      | Furniture   | 5     |
+      | Clothing    | 5     |
+      | Food        | 5     |
