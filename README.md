@@ -1,10 +1,10 @@
-# Lecture 15: End to end test: shopping cart, checkout and payment
+# Lecture 16: Debugging: screenshots, trace viewer and config
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=_7PNiXN0Dfc (public from 22 Jan 2027)
+Video: https://www.youtube.com/watch?v=KiKD_bEnU1g (public from 24 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 15. To code along, start from the branch [`lecture-14`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-14).
+This branch has the project exactly as it is at the end of lecture 16. To code along, start from the branch [`lecture-15`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-15).
 
 ## Before you start
 
@@ -21,6 +21,8 @@ npm test
 ```
 
 Only the smoke tests: `npm run test:smoke`
+
+Watch the browser in slow motion: `HEADED=1 SLOWMO=400 npm test`
 
 ## All lectures
 

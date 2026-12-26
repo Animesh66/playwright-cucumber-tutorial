@@ -10,7 +10,7 @@ export class RegisterPage {
   }
 
   async open() {
-    await this.page.goto('http://localhost:5173/register');
+    await this.page.goto('/register');
   }
 
   async fill(details: Details) {

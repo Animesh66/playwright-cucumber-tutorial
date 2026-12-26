@@ -12,7 +12,7 @@ export class ShopPage {
   }
 
   async open() {
-    await this.page.goto('http://localhost:5173/shop');
+    await this.page.goto('/shop');
   }
 
   async chooseCategory(category: string) {
