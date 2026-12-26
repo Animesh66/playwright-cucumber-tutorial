@@ -1,25 +1,31 @@
 import { Given, When, Then } from '@cucumber/cucumber';
 import { expect } from '@playwright/test';
-import { page } from '../support/hooks';
+import { CustomWorld } from '../support/world';
 
-Given('I am on the login page', async function () {
-  await page.goto('http://localhost:5173/login');
+Given('I am on the login page', async function (this: CustomWorld) {
+  await this.page.goto('http://localhost:5173/login');
 });
 
-When('I login with email {string} and password {string}', async function (email: string, password: string) {
-  await page.getByPlaceholder('you@example.com').fill(email);
-  await page.getByPlaceholder('Enter your password').fill(password);
-  await page.getByRole('button', { name: 'Sign In' }).click();
+When('I login with email {string} and password {string}', async function (this: CustomWorld, email: string, password: string) {
+  this.email = email;
+  await this.page.getByPlaceholder('you@example.com').fill(email);
+  await this.page.getByPlaceholder('Enter your password').fill(password);
+  await this.page.getByRole('button', { name: 'Sign In' }).click();
 });
 
-Then('I should see the greeting {string}', async function (greeting: string) {
-  await expect(page.getByText(greeting)).toBeVisible();
+Then('I should see the greeting {string}', async function (this: CustomWorld, greeting: string) {
+  await expect(this.page.getByText(greeting)).toBeVisible();
 });
 
-Then('I should see the login error {string}', async function (message: string) {
-  await expect(page.getByText(message)).toBeVisible();
+Then('I should see the login error {string}', async function (this: CustomWorld, message: string) {
+  await expect(this.page.getByText(message)).toBeVisible();
 });
 
-Then('I should still be on the login page', async function () {
-  await expect(page).toHaveURL(/\/login$/);
+Then('I should still be on the login page', async function (this: CustomWorld) {
+  await expect(this.page).toHaveURL(/\/login$/);
+});
+
+Then('my account page should show my email', async function (this: CustomWorld) {
+  await this.page.getByRole('link', { name: 'My Account' }).click();
+  await expect(this.page.getByText(this.email)).toBeVisible();
 });

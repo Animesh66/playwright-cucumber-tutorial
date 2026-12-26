@@ -1,10 +1,10 @@
-# Lecture 5: Cucumber hooks: Before, After, BeforeAll and AfterAll
+# Lecture 6: Custom World: share page and data between steps
 
 Part of the YouTube series [Playwright with Cucumber BDD Full Course](https://www.youtube.com/playlist?list=PLTudpKs7hY4k) on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh).
 
-Video: https://www.youtube.com/watch?v=MLcg28idr6k (public from 4 Jan 2027)
+Video: https://www.youtube.com/watch?v=HTOhrpjYLKA (public from 6 Jan 2027)
 
-This branch has the project exactly as it is at the end of lecture 5. To code along, start from the branch [`lecture-04`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-04).
+This branch has the project exactly as it is at the end of lecture 6. To code along, start from the branch [`lecture-05`](https://github.com/Animesh66/playwright-cucumber-tutorial/tree/lecture-05).
 
 ## Before you start
 
